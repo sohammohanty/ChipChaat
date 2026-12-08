@@ -1,0 +1,171 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper{
+    padding: 1%;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.clearfix{
+    float: none;
+    clear: both;
+}
+
+.tbl-full{
+    width: 100%;
+}
+.tbl-30{
+    width: 30%;
+}
+
+table tr th{
+    border-bottom: 1px solid black;
+    padding: 1%;
+    text-align: left;
+}
+
+table tr td{
+    padding: 1%;
+}
+
+.btn-primary{
+    background-color: #1e90ff;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-primary:hover{
+    background-color: #3742fa;
+}
+
+.btn-secondary{
+    background-color: #7bed9f;
+    padding: 1%;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-secondary:hover{
+    background-color: #2ed573;
+}
+
+.btn-danger{
+    background-color: #ff6b81;
+    padding: 1%;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-danger:hover{
+    background-color: #ff4757;
+}
+
+.success{
+    color: #2ed573;
+}
+.error{
+    color: #ff4757;
+}
+
+
+/* CSS for Menu */
+.menu{
+    border-bottom: 1px solid grey;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    display: inline;
+    padding: 1%;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color:  #45637d;
+}
+.menu ul li a:hover{
+    color:  #364c5f;
+}
+
+/* CSS for main-content */
+.main-content{
+    background-color: #f1f2f6;
+    padding: 3% 0;
+}
+
+.col-4{
+    width: 18%;
+    background-color: white;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+}
+
+
+/* CSS for Footer */
+.footer{
+    background-color:  #45637d;
+    color: white;
+}
+
+/* CSS for Login */
+.login{
+    border: 1px solid grey;
+    width: 20%;
+    margin: 10% auto;
+    padding: 2%;
+}
+
+/* Your orders Table */
+
+.content-table {
+    border-collapse: collapse;
+    font-size: 0.9em;
+    min-width: 800px;
+    border-radius: 5px 5px 0 0;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.content-table thead tr {
+    background-color: #45637d;
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.content-table th,
+.content-table td {
+    padding: 12px 15px;
+}
+
+.content-table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.content-table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.content-table tbody tr:last-of-type {
+    border-bottom: 2px solid #45637d;
+}
+
+.content-table tbody tr.active-row {
+    font-weight: bold;
+    color: #45637d;
+}
+/* Responsive ChipChaat administration */
+*{box-sizing:border-box}body{background:#f7f3ed;color:#29221d;font:15px/1.5 system-ui,sans-serif;margin:0;min-height:100vh}a{color:#a62b20} .wrapper{width:min(95%,1280px);padding:20px;margin:auto}.menu{background:#fff;border-bottom:1px solid #e8ded3}.admin-brand{display:block;font-weight:900;font-size:24px;color:#b52b1e;text-decoration:none;margin-bottom:12px}.admin-brand span{font-size:13px;color:#75675c}.menu ul{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:0;padding:0}.menu ul li{padding:0}.menu ul li a{display:block;padding:9px 14px;border-radius:8px;color:#352c26}.menu ul li a:hover{background:#fff0d1;color:#b52b1e}.main-content{background:transparent;padding:24px 0;min-height:65vh}.main-content .wrapper{overflow-x:auto}.main-content h1{font-size:clamp(23px,4vw,36px);font-weight:800}.main-content .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:0}.main-content .row .col{background:white;padding:24px 12px;border-radius:14px;border:1px solid #e8ded3;min-width:0}.tbl-full,.content-table{min-width:760px;width:100%;background:white;border-collapse:collapse}.tbl-full th,.content-table th{background:#30251f;color:#fff}.tbl-full td,.tbl-full th,.content-table td,.content-table th{padding:12px;overflow-wrap:anywhere}.tbl-full img{max-width:90px;height:auto}.tbl-30{width:100%;max-width:720px;background:white;border-radius:12px}.tbl-30 td{padding:12px}.main-content input:not([type=radio]):not([type=checkbox]):not([type=submit]),.main-content select,.main-content textarea,.auth-card input{max-width:100%;width:100%;padding:11px;border:1px solid #d6cbbd;border-radius:8px;background:#fff;font:inherit}.btn-primary,.btn-secondary,.btn-danger{display:inline-block;border:0;border-radius:8px;padding:11px 16px;font-weight:700;cursor:pointer;text-decoration:none}.btn-primary,.btn-secondary{background:#b52b1e;color:#fff}.btn-primary:hover,.btn-secondary:hover{background:#8f2017;color:#fff}.footer{background:#30251f;color:#fff}.footer p{margin:0}.auth-page{display:grid;place-items:center;padding:20px;background:radial-gradient(circle at top left,#ffcf56,#fff8e9 55%,#f5ded2)}.auth-card{width:min(100%,440px);background:white;padding:clamp(22px,5vw,40px);border-radius:22px;box-shadow:0 18px 50px #5e34221c}.auth-brand{font-size:30px;font-weight:950;color:#29221d;letter-spacing:-1.5px}.auth-brand span{color:#b52b1e}.kicker{font-size:12px;font-weight:800;letter-spacing:2px;color:#b52b1e;margin:20px 0 6px}.auth-card h1{font-size:32px;margin:0 0 8px}.auth-card p{color:#776b61;margin-bottom:22px}.auth-card label,.admin-form label{display:block;font-weight:700;margin:12px 0 5px}.auth-card button{width:100%;margin:22px 0}.auth-card>a{display:block;text-align:center}.error,.success{padding:10px;border-radius:8px;margin:10px 0}.error{background:#ffe9e5;color:#9d2217}.success{background:#e4f5e8;color:#216c36}.admin-form{max-width:600px;padding:24px;background:white;border-radius:14px}.admin-form button{margin-top:20px}@media(max-width:600px){.wrapper{padding:12px}.menu ul li a{padding:8px;font-size:13px}.tbl-30 tr,.tbl-30 td{display:block;width:100%}.tbl-30 td{padding:6px}.main-content .row{grid-template-columns:repeat(2,minmax(0,1fr))}.main-content .row .col{padding:15px 8px}.main-content .row h1{font-size:23px}}
+.tbl-full a img,.content-table a img{width:25px;height:auto}.auth-card input:focus,.admin-form input:focus{outline:2px solid #ffc83e;outline-offset:2px}.main-content .row .col{width:auto;max-width:none}.main-content .wrapper>p{overflow-wrap:anywhere}

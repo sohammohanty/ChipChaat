@@ -1,0 +1,3 @@
+<FilesMatch "(?i)\.(sql|zip|txt|md)$">
+    Require all denied
+</FilesMatch>

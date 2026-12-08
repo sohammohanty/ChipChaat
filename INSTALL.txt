@@ -1,0 +1,13 @@
+CHIPCHAAT — FRESH DATABASE SETUP
+PHP 8.x with mysqli, MySQL/MariaDB, Apache.
+
+1. Extract this ZIP. Upload the contents of chipchaat/ into your hosting document root (htdocs or public_html). For XAMPP use D:\xampp\htdocs\chipchaat.
+2. Create a NEW empty MySQL database in phpMyAdmin or hosting control panel. Local name: chipchat (use chipchat_fresh if already present). Do not import over existing tables.
+3. Select that database and import DATABASE/chipchat.sql. No CREATE DATABASE or USE statements are included, so host-prefixed names work.
+4. Edit config/database.php with the exact database host, user, password and name. Save and upload. Local XAMPP defaults are included.
+5. Open the site URL and /admin/login.php in a private browser window.
+6. Initial admin: admin / Cc!E9lsoRhzdIzhWVhp9a
+7. Immediately change this password in Admin > Password. Do not publish database credentials or this package with its seed hash to a public repository. Remove DATABASE/ and INSTALL.txt from the public hosting directory after importing.
+8. Create a customer through register.php and sign in, place a test order and verify in admin. No dummy customer or order is included.
+9. Use HTTPS. GitHub Pages cannot execute PHP; use PHP/MySQL hosting.
+10. This is an educational direct-order demo, not a fully hardened production store. Legacy admin CRUD requires further security review (including CSRF, SQL queries, output escaping). No cart or payment gateway. PHP syntax and password hash verified; live MySQL/browser testing not available here. Responsive styles retained from your latest ZIP.
